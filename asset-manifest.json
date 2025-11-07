@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/barcodeGenereation/static/css/main.e6c13ad2.css",
+    "main.js": "/barcodeGenereation/static/js/main.b3bac53e.js",
+    "static/js/239.b6dd8fd7.chunk.js": "/barcodeGenereation/static/js/239.b6dd8fd7.chunk.js",
+    "static/js/977.b948dfb5.chunk.js": "/barcodeGenereation/static/js/977.b948dfb5.chunk.js",
+    "static/js/455.96dc3053.chunk.js": "/barcodeGenereation/static/js/455.96dc3053.chunk.js",
+    "static/js/453.8900e44b.chunk.js": "/barcodeGenereation/static/js/453.8900e44b.chunk.js",
+    "index.html": "/barcodeGenereation/index.html",
+    "main.e6c13ad2.css.map": "/barcodeGenereation/static/css/main.e6c13ad2.css.map",
+    "main.b3bac53e.js.map": "/barcodeGenereation/static/js/main.b3bac53e.js.map",
+    "239.b6dd8fd7.chunk.js.map": "/barcodeGenereation/static/js/239.b6dd8fd7.chunk.js.map",
+    "977.b948dfb5.chunk.js.map": "/barcodeGenereation/static/js/977.b948dfb5.chunk.js.map",
+    "455.96dc3053.chunk.js.map": "/barcodeGenereation/static/js/455.96dc3053.chunk.js.map",
+    "453.8900e44b.chunk.js.map": "/barcodeGenereation/static/js/453.8900e44b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.b3bac53e.js"
+  ]
+}
